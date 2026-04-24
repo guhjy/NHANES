@@ -1,0 +1,14 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.positai
+.DS_Store
+Thumbs.db
+
+# optional: large raw data and outputs
+data/
+output/
+results/
+*.html
+*.xlsx
